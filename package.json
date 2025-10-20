@@ -1,0 +1,25 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "lint":"standard"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ortsac123/react.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ortsac123/react/issues"
+  },
+  "homepage": "https://github.com/ortsac123/react#readme",
+  "devDependencies": {
+    "standard": "^17.1.2"
+  }
+}
